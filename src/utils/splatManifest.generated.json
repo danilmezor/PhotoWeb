@@ -1133,6 +1133,42 @@
     "fov": 93.3,
     "sog": "/splats/yosemite/_AC16711.sog"
   },
+  "/photos/yosemite/_DSC1533-Edit.jpg": {
+    "bytes": 6539902,
+    "depth": "/depth/yosemite/_DSC1533-Edit.png",
+    "fov": 85.7,
+    "sog": "/splats/yosemite/_DSC1533-Edit.sog"
+  },
+  "/photos/yosemite/_DSC1855-Edit.jpg": {
+    "bytes": 6651295,
+    "depth": "/depth/yosemite/_DSC1855-Edit.png",
+    "fov": 70.3,
+    "sog": "/splats/yosemite/_DSC1855-Edit.sog"
+  },
+  "/photos/yosemite/_DSC1867-Edit.jpg": {
+    "bytes": 6752710,
+    "depth": "/depth/yosemite/_DSC1867-Edit.png",
+    "fov": 17.5,
+    "sog": "/splats/yosemite/_DSC1867-Edit.sog"
+  },
+  "/photos/yosemite/_DSC1885-Edit.jpg": {
+    "bytes": 6158191,
+    "depth": "/depth/yosemite/_DSC1885-Edit.png",
+    "fov": 81.7,
+    "sog": "/splats/yosemite/_DSC1885-Edit.sog"
+  },
+  "/photos/yosemite/_DSC1890-Edit.jpg": {
+    "bytes": 6637979,
+    "depth": "/depth/yosemite/_DSC1890-Edit.png",
+    "fov": 57.7,
+    "sog": "/splats/yosemite/_DSC1890-Edit.sog"
+  },
+  "/photos/yosemite/_DSC2023-Edit.jpg": {
+    "bytes": 6107431,
+    "depth": "/depth/yosemite/_DSC2023-Edit.png",
+    "fov": 10.5,
+    "sog": "/splats/yosemite/_DSC2023-Edit.sog"
+  },
   "/photos/yosemite/_DSC9228.jpg": {
     "bytes": 6655861,
     "depth": "/depth/yosemite/_DSC9228.png",

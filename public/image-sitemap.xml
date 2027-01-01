@@ -138,7 +138,7 @@
       <image:loc>https://danilzanozin.com/photos/lassen-volcanic/_DSC8357-Edit.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC9228.jpg</image:loc>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1885-Edit.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://danilzanozin.com/photos/JMT/_DSC1510.jpg</image:loc>
@@ -503,6 +503,24 @@
   </url>
   <url>
     <loc>https://danilzanozin.com/yosemite</loc>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1885-Edit.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC2023-Edit.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1890-Edit.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1855-Edit.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1867-Edit.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1533-Edit.jpg</image:loc>
+    </image:image>
     <image:image>
       <image:loc>https://danilzanozin.com/photos/yosemite/_DSC9228.jpg</image:loc>
     </image:image>
@@ -1444,6 +1462,42 @@
     <loc>https://danilzanozin.com/photo/lassen-volcanic-dsc9002</loc>
     <image:image>
       <image:loc>https://danilzanozin.com/photos/lassen-volcanic/_DSC9002-HDR-Edit.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://danilzanozin.com/photo/yosemite-dsc1885</loc>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1885-Edit.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://danilzanozin.com/photo/yosemite-dsc2023</loc>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC2023-Edit.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://danilzanozin.com/photo/yosemite-dsc1890</loc>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1890-Edit.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://danilzanozin.com/photo/yosemite-dsc1855</loc>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1855-Edit.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://danilzanozin.com/photo/yosemite-dsc1867</loc>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1867-Edit.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://danilzanozin.com/photo/yosemite-dsc1533</loc>
+    <image:image>
+      <image:loc>https://danilzanozin.com/photos/yosemite/_DSC1533-Edit.jpg</image:loc>
     </image:image>
   </url>
   <url>

@@ -180,6 +180,12 @@ const lassenVolcanicFiles = [
 ];
 
 const yosemiteFiles = [
+  "_DSC1885-Edit.jpg",
+  "_DSC2023-Edit.jpg",
+  "_DSC1890-Edit.jpg",
+  "_DSC1855-Edit.jpg",
+  "_DSC1867-Edit.jpg",
+  "_DSC1533-Edit.jpg",
   "_DSC9228.jpg",
   "_DSC9351.jpg",
   "_DSC9410.jpg",
