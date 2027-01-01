@@ -8,8 +8,11 @@ import { largestWebp } from './imageVariants.js';
 
 export const heroPhotos = [
     '/photos/landscapes/_DSC0874-Edit.jpg',
+    '/photos/yosemite/_DSC1885-Edit.jpg',
     '/photos/cities/_AC16368-Pano.jpg',
+    '/photos/yosemite/_DSC1890-Edit.jpg',
     '/photos/landscapes/_DSC0454-Edit.jpg',
+    '/photos/yosemite/_DSC2023-Edit.jpg',
     '/photos/landscapes/_DSC1471-Enhanced-NR.jpg',
     '/photos/landscapes/_DSC2014.jpg',
     '/photos/JMT/_DSC3788-Enhanced-NR.jpg',
