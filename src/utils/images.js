@@ -197,10 +197,8 @@ const yosemiteFiles = [
   "_AC16711.jpg",
   // Rented from the JMT gallery (Yosemite stretch of the trail) — full paths,
   // so these keep their JMT permalinks and don't mint duplicate photo pages.
-  "/photos/JMT/_DSC3751.jpg",
   "/photos/JMT/_DSC3788-Enhanced-NR.jpg",
   "/photos/JMT/_DSC3804-Edit.jpg",
-  "/photos/JMT/_DSC4039.jpg",
   "/photos/JMT/_DSC4063-Enhanced-NR.jpg"
 ];
 const hstFiles = [
@@ -218,7 +216,27 @@ const hstFiles = [
   "_DSC0293.jpg"
 ];
 
-export const images = {
+// Photos kept on the site but left out of their gallery grid. Each one keeps
+// its /photo/<slug> page, URL and prev/next links (photoRegistry reads
+// `allImages`); only the grids, covers and gallery sitemaps skip it. To hide a
+// photo, add its src here and leave it in the <name>Files array above —
+// deleting it there would 404 its permalink. Rented entries are the exception:
+// just delete those, since their page belongs to the owning gallery.
+const unlisted = new Set([
+  '/photos/landscapes/_AC11398-Edit.JPG',
+  '/photos/landscapes/_AC15794-HDR-2.jpg',
+  '/photos/landscapes/_AC16043.jpg',
+  '/photos/landscapes/_AC16126.jpg',
+  '/photos/landscapes/njcRmx4hCQA.jpg',
+  '/photos/landscapes/_DSC1266-Edit.jpg',
+  '/photos/grand-canyon/_DSC6792.jpg',
+  '/photos/grand-canyon/_DSC7101.jpg',
+  '/photos/yosemite/_DSC9228.jpg',
+  '/photos/yosemite/_DSC9351.jpg',
+]);
+
+// Every photo, unlisted ones included. Use `images` for anything displayed.
+export const allImages = {
   landscapes: mapCategoryFiles('landscapes', landscapeFiles),
   cities: mapCategoryFiles('cities', cityFiles),
   people: mapCategoryFiles('people', peopleFiles),
@@ -237,3 +255,10 @@ export const images = {
     },
   ],
 };
+
+export const images = Object.fromEntries(
+  Object.entries(allImages).map(([key, photos]) => [
+    key,
+    photos.filter((photo) => !unlisted.has(photo.src)),
+  ])
+);

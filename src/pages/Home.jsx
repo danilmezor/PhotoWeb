@@ -16,7 +16,7 @@ import {
 import '../styles/Home.css';
 
 const collections = [
-    { id: 'landscapes', title: 'Landscapes', image: '/photos/landscapes/_AC11398-Edit.JPG', link: '/landscapes' },
+    { id: 'landscapes', title: 'Landscapes', image: '/photos/landscapes/_DSC0874-Edit.jpg', link: '/landscapes' },
     { id: 'cities', title: 'Cities', image: '/photos/cities/_AC15369.jpg', link: '/cities' },
     { id: 'people', title: 'People', image: '/photos/people/81dJdwzh6qQ.jpg', link: '/people' },
     { id: 'events', title: 'Events', image: '/photos/events/_AC17417.jpg', link: '/events' },

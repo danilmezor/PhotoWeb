@@ -15,7 +15,7 @@ export const SOCIAL_PROFILES = [
   'https://github.com/danilmezor',
 ];
 
-export const DEFAULT_SOCIAL_IMAGE = '/photos/landscapes/_AC11398-Edit.JPG';
+export const DEFAULT_SOCIAL_IMAGE = '/photos/landscapes/_DSC0874-Edit.jpg';
 
 const trimTrailingSlash = (value) => value.replace(/\/+$/, '');
 const withProtocol = (value) => (value && !/^https?:\/\//i.test(value) ? `https://${value}` : value);

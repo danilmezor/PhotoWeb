@@ -2,12 +2,12 @@
 // indexed here with a stable slug, prev/next links inside its gallery, and
 // any EXIF metadata that the build-time extractor pulled from the JPEG.
 //
-// "Primary home" means the gallery the photo belongs to in `images`/`jmtData`.
+// "Primary home" means the gallery the photo belongs to in `allImages`/`jmtData`.
 // The same photo can appear in favorites, hero lists, or as a rented entry in
 // another gallery's grid — those don't create a new permalink; the photo's
 // permalink always points back to its primary gallery's slot.
 
-import { images, formatTitle, titleFromSrc } from './images.js';
+import { allImages, formatTitle, titleFromSrc } from './images.js';
 import { jmtData } from './jmtData.js';
 import { metaFor } from './photoMeta.js';
 import exifIndex from './exifData.generated.json' with { type: 'json' };
@@ -71,7 +71,7 @@ const buildAllPhotos = () => {
 
     // Each category gallery contributes its photos.
     for (const gallery of CATEGORY_GALLERIES) {
-        const photos = images[gallery.key] || [];
+        const photos = allImages[gallery.key] || []; // includes unlisted photos
         for (const photo of photos) {
             // Rented photos display in this gallery but belong to another —
             // their permalink lives with the owning gallery's entry.
